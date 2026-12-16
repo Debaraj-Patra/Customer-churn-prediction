@@ -1,5 +1,8 @@
 # Telecom Customer Churn Prediction
 
+## 🚀 Live Demo
+
+**Try the application:** [customer churn Prediction App]https://customer-churn-prediction-ebschwbohdaf3dxhvoxxsx.streamlit.app/
 An educational machine-learning project that estimates the likelihood of customer churn using the Telco Customer Churn dataset. The repository includes an exploratory-analysis notebook, serialized model artifacts, and a Streamlit interface for interactive predictions.
 
 **Repository maintainer:** [Debaraj Patra](https://github.com/Debaraj-Patra)
